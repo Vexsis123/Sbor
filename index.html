@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Поможем Тимофею — сбор на лечение</title>
+  <meta name="description" content="Сайт для сбора средств на лечение Тимофея. Помогите спасти друга." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-pixels"></div>
+
+  <header class="header">
+    <div class="container nav">
+      <div class="logo">
+        <span class="logo-main">Поможем</span>
+        <span class="logo-accent">Тимофею</span>
+      </div>
+
+      <nav class="menu">
+        <a href="#about">О Тимофее</a>
+        <a href="#help">Как помочь</a>
+        <a href="#report">Отчётность</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="badge">Сбор средств на лечение</div>
+          <h1>Поможем Тимофею пройти лечение</h1>
+          <p class="hero-subtitle">
+            Этот сайт создан, чтобы собрать деньги на лечение моего друга Тимофея.
+            Любая сумма важна. Даже небольшой перевод может приблизить его к выздоровлению.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#help" class="btn btn-gold">Помочь сейчас</a>
+            <a href="#about" class="btn btn-dark">Узнать историю</a>
+          </div>
+
+          <div class="donation-progress-card">
+            <div class="progress-top">
+              <span>Собрано: <strong id="raised">125 000 ₽</strong></span>
+              <span>Цель: <strong id="goal">500 000 ₽</strong></span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill" style="width: 25%;"></div>
+            </div>
+            <div class="progress-note">Каждый перевод помогает приблизиться к цели.</div>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="game-card">
+            <div class="pixel-sword"></div>
+            <div class="pixel-block block-gold"></div>
+            <div class="pixel-block block-grass"></div>
+            <div class="pixel-block block-diamond"></div>
+
+            <div class="avatar-card">
+              <div class="avatar-face">
+                <div class="eye left"></div>
+                <div class="eye right"></div>
+                <div class="mouth"></div>
+              </div>
+              <p class="avatar-title">Тимофей</p>
+              <p class="avatar-text">Сильный парень, которому сейчас нужна помощь.</p>
+            </div>
+
+            <div class="cube cube-1"></div>
+            <div class="cube cube-2"></div>
+            <div class="cube cube-3"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>О Тимофее</h2>
+        <div class="content-box">
+          <p>
+            Тимофей — добрый, сильный и очень важный для меня человек. Сейчас он проходит
+            тяжёлый период и нуждается в лечении. Чтобы помочь ему, мы открыли этот сбор.
+          </p>
+          <p>
+            Здесь можно кратко и честно рассказать его историю:
+            когда начались проблемы со здоровьем, на что именно нужны деньги,
+            почему лечение важно начать как можно скорее.
+          </p>
+          <p>
+            <strong>Важно:</strong> если ты будешь публиковать сайт открыто,
+            обязательно добавь подтверждающие документы, выписки, назначения врачей
+            и информацию о том, кто собирает средства.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gold-section">
+      <div class="container">
+        <h2>Почему важна любая помощь</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Даже маленькая сумма важна</h3>
+            <p>
+              50, 100 или 500 рублей — это тоже помощь. Когда помогает много людей,
+              собирается большая сумма.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Можно помочь репостом</h3>
+            <p>
+              Если нет возможности перевести деньги, можно отправить сайт друзьям,
+              знакомым или выложить в соцсетях.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Поддержка тоже лечит</h3>
+            <p>
+              Добрые слова, внимание и участие помогают не меньше денег.
+              Тимофею сейчас очень нужна моральная поддержка.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="help" class="section">
+      <div class="container">
+        <h2>Как помочь</h2>
+
+        <div class="help-grid">
+          <div class="content-box">
+            <h3>1. Перевод по реквизитам</h3>
+            <p>Вставь сюда свои настоящие данные:</p>
+
+            <div class="pay-box">
+              <p><strong>Получатель:</strong> Тимофей / ФИО сборщика</p>
+              <p><strong>Банк:</strong> Сбер / Тинькофф / другой</p>
+              <p><strong>Номер карты:</strong> 0000 0000 0000 0000</p>
+              <p><strong>Телефон для перевода:</strong> +7 (900) 000-00-00</p>
+            </div>
+
+            <button class="btn btn-gold" onclick="copyCard()">
+              Скопировать номер карты
+            </button>
+            <p id="copyMessage" class="small-message"></p>
+          </div>
+
+          <div class="content-box">
+            <h3>2. Донат по ссылке</h3>
+            <p>
+              Если ты используешь специальный сервис пожертвований,
+              размести здесь кнопку.
+            </p>
+
+            <a class="btn btn-dark full-btn" href="#" target="_blank" rel="noopener">
+              Перейти к безопасному переводу
+            </a>
+
+            <p class="small-note">
+              Лучше использовать проверенные сервисы и обязательно показывать отчётность.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="report" class="section">
+      <div class="container">
+        <h2>Отчётность</h2>
+        <div class="content-box">
+          <p>
+            Чтобы люди доверяли сбору, здесь нужно размещать:
+          </p>
+          <ul class="report-list">
+            <li>медицинские документы и назначения;</li>
+            <li>чеки об оплате лечения и лекарств;</li>
+            <li>отчёты о поступлениях;</li>
+            <li>обновления о состоянии Тимофея.</li>
+          </ul>
+
+          <div class="mini-report">
+            <div class="mini-report-item">
+              <span class="report-label">Последнее обновление:</span>
+              <span>20.03.2026</span>
+            </div>
+            <div class="mini-report-item">
+              <span class="report-label">Поступило за день:</span>
+              <span>8 500 ₽</span>
+            </div>
+            <div class="mini-report-item">
+              <span class="report-label">Потрачено на лечение:</span>
+              <span>0 ₽</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section gold-section">
+      <div class="container">
+        <h2>Контакты</h2>
+        <div class="content-box">
+          <p><strong>Ответственный за сбор:</strong> Укажи своё имя</p>
+          <p><strong>Телефон:</strong> +7 (900) 000-00-00</p>
+          <p><strong>Telegram:</strong> @your_username</p>
+          <p><strong>Email:</strong> you@example.com</p>
+          <p class="contact-note">
+            Если у вас есть вопросы по сбору, документам или переводу, свяжитесь с нами.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Поможем Тимофею. Сайт создан для сбора средств на лечение.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
